@@ -1090,6 +1090,15 @@
 <script>
     const menuToggle = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector(".nav-links");
+    const logo = document.querySelector(".logo");
+
+    // Change the logo label when the visitor scrolls away from the homepage top.
+    function updateLogoLabel() {
+        logo.textContent = window.scrollY > 80 ? "Back to Home" : "Hazem Taha";
+    }
+
+    window.addEventListener("scroll", updateLogoLabel, { passive: true });
+    updateLogoLabel();
 
     menuToggle.addEventListener("click", () => {
         const isOpen = navLinks.style.display === "flex";
