@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650">
+<rect width="1200" height="650" rx="20" fill="#f4f7fb"/>
+<rect width="1200" height="76" rx="20" fill="#172554"/>
+<text x="38" y="49" font-family="Arial" font-size="28" font-weight="bold" fill="white">INCOME STATEMENT</text>
+<text x="40" y="112" font-family="Arial" font-size="16" fill="#52627b">Illustrative layout preview • P&L and financial analysis</text>
+<g font-family="Arial" fill="#26364f">
+<rect x="40" y="145" width="350" height="125" rx="12" fill="#fff" stroke="#d9e1ed"/><rect x="425" y="145" width="350" height="125" rx="12" fill="#fff" stroke="#d9e1ed"/><rect x="810" y="145" width="350" height="125" rx="12" fill="#fff" stroke="#d9e1ed"/>
+<text x="65" y="184" font-size="18"> Operation Revenue</text><text x="65" y="235" font-size="34" font-weight="bold">Revenue</text>
+<text x="450" y="184" font-size="18">Gross Margin</text><text x="450" y="235" font-size="34" font-weight="bold">Margin</text>
+<text x="835" y="184" font-size="18">Gross Margin %</text><text x="835" y="235" font-size="34" font-weight="bold">Profitability</text>
+<rect x="40" y="300" width="700" height="300" rx="12" fill="#fff" stroke="#d9e1ed"/><rect x="775" y="300" width="385" height="300" rx="12" fill="#fff" stroke="#d9e1ed"/>
+<text x="68" y="340" font-size="20" font-weight="bold">Profit & Loss Breakdown</text>
+<path d="M85 530 L190 490 L295 510 L400 435 L505 455 L610 390 L690 405" fill="none" stroke="#2878d0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#dbeafe"><rect x="810" y="380" width="300" height="28" rx="6"/><rect x="810" y="435" width="235" height="28" rx="6"/><rect x="810" y="490" width="270" height="28" rx="6"/></g>
+<g fill="#159b80"><rect x="810" y="380" width="210" height="28" rx="6"/><rect x="810" y="435" width="160" height="28" rx="6"/><rect x="810" y="490" width="185" height="28" rx="6"/></g>
+</g></svg>
