@@ -19,7 +19,7 @@
             Hazem Taha
         </a>
 
-        <button class="menu-toggle" aria-label="Open navigation menu">
+        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
             ☰
         </button>
 
@@ -1092,8 +1092,19 @@
     const navLinks = document.querySelector(".nav-links");
 
     menuToggle.addEventListener("click", () => {
-        navLinks.style.display =
-            navLinks.style.display === "flex" ? "none" : "flex";
+        const isOpen = navLinks.style.display === "flex";
+        navLinks.style.display = isOpen ? "none" : "flex";
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    });
+
+    // Close the mobile menu after selecting a section.
+    navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            if (window.matchMedia("(max-width: 850px)").matches) {
+                navLinks.style.display = "none";
+                menuToggle.setAttribute("aria-expanded", "false");
+            }
+        });
     });
 </script>
 </body>
